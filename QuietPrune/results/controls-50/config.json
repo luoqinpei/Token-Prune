@@ -1,0 +1,55 @@
+{
+  "name": "controls-50",
+  "adapter": {
+    "model": "OpenGVLab/InternVL3-1B-hf",
+    "samples": "10000",
+    "revision": "014c0583a0d4bedf29fbe2dbff4f865eb998e171",
+    "sha256": "a9f2cbe0fee10b06887a3ad0636b914cf91c9b87be55398896bef7ef88f5ab86"
+  },
+  "benchmarks": [
+    "MMBench",
+    "MMStar",
+    "MMMU",
+    "HallusionBench",
+    "AI2D",
+    "OCRBench"
+  ],
+  "drop": 0.5,
+  "methods": [
+    "unstructured",
+    "random_init"
+  ],
+  "random_adapter": {
+    "revision": "014c0583a0d4bedf29fbe2dbff4f865eb998e171",
+    "model": "OpenGVLab/InternVL3-1B-hf",
+    "initialization": "random",
+    "samples": "10000",
+    "sha256": "7b5ec51db78067ff04ba76116312aa115b35dfbe12fc9357f8b45594e99614f0"
+  },
+  "limit": null,
+  "max_tiles": null,
+  "seed": 42,
+  "device": "cuda",
+  "policies": {
+    "unpruned": {
+      "drop": 0,
+      "guided": true,
+      "aggregate": true,
+      "structured": true
+    },
+    "unstructured": {
+      "drop": 0.5,
+      "guided": true,
+      "aggregate": true,
+      "structured": false
+    },
+    "random_init": {
+      "drop": 0.5,
+      "guided": true,
+      "aggregate": true,
+      "structured": true
+    }
+  },
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "torch": "2.11.0+cu128"
+}

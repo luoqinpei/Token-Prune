@@ -1,0 +1,47 @@
+{
+  "name": "eval-50",
+  "adapter": {
+    "samples": "10000",
+    "revision": "014c0583a0d4bedf29fbe2dbff4f865eb998e171",
+    "model": "OpenGVLab/InternVL3-1B-hf",
+    "sha256": "a9f2cbe0fee10b06887a3ad0636b914cf91c9b87be55398896bef7ef88f5ab86"
+  },
+  "benchmarks": [
+    "MMBench",
+    "MMStar",
+    "MMMU",
+    "HallusionBench",
+    "AI2D",
+    "OCRBench"
+  ],
+  "drop": 0.5,
+  "ablations": true,
+  "limit": null,
+  "max_tiles": null,
+  "seed": 42,
+  "device": "cuda",
+  "policies": {
+    "unpruned": {
+      "drop": 0,
+      "guided": true,
+      "aggregate": true
+    },
+    "quietprune": {
+      "drop": 0.5,
+      "guided": true,
+      "aggregate": true
+    },
+    "saliency": {
+      "drop": 0.5,
+      "guided": false,
+      "aggregate": true
+    },
+    "no_aggregation": {
+      "drop": 0.5,
+      "guided": true,
+      "aggregate": false
+    }
+  },
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "torch": "2.11.0+cu128"
+}

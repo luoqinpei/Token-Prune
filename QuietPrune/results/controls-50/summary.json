@@ -1,0 +1,219 @@
+{
+  "datasets": {
+    "MMBench": {
+      "rows": 4329,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 72.5085910652921,
+          "prefill_ms": 53.49328247092356,
+          "visual_tokens": 1296.853776853777,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "unstructured": {
+          "score": 71.3917525773196,
+          "prefill_ms": 35.1976538290519,
+          "visual_tokens": 648.4268884268885,
+          "relative_accuracy_pct": 98.45971563981044,
+          "latency_reduction_pct": 34.20173112729865,
+          "pruned_pct": 50.0
+        },
+        "random_init": {
+          "score": 71.56357388316151,
+          "prefill_ms": 34.984767471940756,
+          "visual_tokens": 648.4268884268885,
+          "relative_accuracy_pct": 98.69668246445497,
+          "latency_reduction_pct": 34.59969952123084,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "MMStar": {
+      "rows": 1500,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 52.06666666666667,
+          "prefill_ms": 53.166639097811036,
+          "visual_tokens": 1299.6266666666668,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "unstructured": {
+          "score": 49.86666666666667,
+          "prefill_ms": 34.880120881988354,
+          "visual_tokens": 649.8133333333334,
+          "relative_accuracy_pct": 95.77464788732394,
+          "latency_reduction_pct": 34.39472294304864,
+          "pruned_pct": 50.0
+        },
+        "random_init": {
+          "score": 50.13333333333333,
+          "prefill_ms": 34.55477191833779,
+          "visual_tokens": 649.8133333333334,
+          "relative_accuracy_pct": 96.28681177976951,
+          "latency_reduction_pct": 35.00666488478398,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "MMMU": {
+      "rows": 900,
+      "tile_cap": 12,
+      "metrics": {
+        "unpruned": {
+          "score": 41.0,
+          "prefill_ms": 110.82570091200371,
+          "visual_tokens": 2378.24,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "unstructured": {
+          "score": 40.77777777777778,
+          "prefill_ms": 55.663150459424486,
+          "visual_tokens": 1189.12,
+          "relative_accuracy_pct": 99.4579945799458,
+          "latency_reduction_pct": 49.774149857512406,
+          "pruned_pct": 50.0
+        },
+        "random_init": {
+          "score": 42.333333333333336,
+          "prefill_ms": 54.68597493703581,
+          "visual_tokens": 1189.12,
+          "relative_accuracy_pct": 103.25203252032522,
+          "latency_reduction_pct": 50.655872701895376,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "HallusionBench": {
+      "rows": 951,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 35.96138255517187,
+          "aAcc": 55.730809674027334,
+          "fAcc": 26.878612716763005,
+          "qAcc": 25.274725274725274,
+          "prefill_ms": 52.08191190029521,
+          "visual_tokens": 1310.149316508938,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "unstructured": {
+          "score": 34.4738610424867,
+          "aAcc": 54.679284963196636,
+          "fAcc": 24.566473988439306,
+          "qAcc": 24.175824175824175,
+          "prefill_ms": 34.510873511020336,
+          "visual_tokens": 655.074658254469,
+          "relative_accuracy_pct": 95.8635586092859,
+          "latency_reduction_pct": 33.737314449808586,
+          "pruned_pct": 50.0
+        },
+        "random_init": {
+          "score": 34.72151070809009,
+          "aAcc": 54.99474237644585,
+          "fAcc": 25.43352601156069,
+          "qAcc": 23.736263736263734,
+          "prefill_ms": 34.29116104233943,
+          "visual_tokens": 655.074658254469,
+          "relative_accuracy_pct": 96.552213071398,
+          "latency_reduction_pct": 34.15917390285923,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "AI2D": {
+      "rows": 3088,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 69.43005181347151,
+          "prefill_ms": 50.1578077317277,
+          "visual_tokens": 1226.5284974093265,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "unstructured": {
+          "score": 67.81088082901555,
+          "prefill_ms": 33.91684652639401,
+          "visual_tokens": 613.2642487046633,
+          "relative_accuracy_pct": 97.66791044776119,
+          "latency_reduction_pct": 32.3797269852772,
+          "pruned_pct": 50.0
+        },
+        "random_init": {
+          "score": 66.80699481865285,
+          "prefill_ms": 33.80523679346399,
+          "visual_tokens": 613.2642487046633,
+          "relative_accuracy_pct": 96.22201492537313,
+          "latency_reduction_pct": 32.6022441525485,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "OCRBench": {
+      "rows": 1000,
+      "tile_cap": 24,
+      "metrics": {
+        "unpruned": {
+          "score": 79.9,
+          "prefill_ms": 146.94610523805022,
+          "visual_tokens": 2998.784,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "unstructured": {
+          "score": 72.5,
+          "prefill_ms": 68.69816729892045,
+          "visual_tokens": 1499.392,
+          "relative_accuracy_pct": 90.73842302878597,
+          "latency_reduction_pct": 53.249412641709306,
+          "pruned_pct": 50.0
+        },
+        "random_init": {
+          "score": 65.4,
+          "prefill_ms": 68.48624546825886,
+          "visual_tokens": 1499.392,
+          "relative_accuracy_pct": 81.85231539424281,
+          "latency_reduction_pct": 53.39363002693247,
+          "pruned_pct": 50.0
+        }
+      }
+    }
+  },
+  "macro": {
+    "unpruned": {
+      "score": 58.47778201676702,
+      "prefill_ms": 77.77857455846858,
+      "visual_tokens": 1751.6970429064513,
+      "relative_accuracy_pct": 100.0,
+      "latency_reduction_pct": 0.0,
+      "pruned_pct": 0.0
+    },
+    "unstructured": {
+      "score": 56.13682314887772,
+      "prefill_ms": 43.811135417799925,
+      "visual_tokens": 875.8485214532257,
+      "relative_accuracy_pct": 95.99684053130112,
+      "latency_reduction_pct": 43.671974362469534,
+      "pruned_pct": 50.0
+    },
+    "random_init": {
+      "score": 55.15979101276186,
+      "prefill_ms": 43.46802627189611,
+      "visual_tokens": 875.8485214532257,
+      "relative_accuracy_pct": 94.32606557640334,
+      "latency_reduction_pct": 44.11311017377949,
+      "pruned_pct": 50.0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "samples": 10000,
+  "steps": 1250,
+  "by_source": {
+    "multi_vqa": 1147,
+    "chartqa": 2162,
+    "sharegpt4v": 1879,
+    "synthdog": 1371,
+    "llava": 2517,
+    "screenqa": 924
+  },
+  "seconds": 483.195,
+  "peak_allocated_gib": 34.811
+}

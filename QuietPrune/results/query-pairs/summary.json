@@ -1,0 +1,23 @@
+{
+  "adapter": {
+    "revision": "014c0583a0d4bedf29fbe2dbff4f865eb998e171",
+    "samples": "10000",
+    "model": "OpenGVLab/InternVL3-1B-hf",
+    "sha256": "a9f2cbe0fee10b06887a3ad0636b914cf91c9b87be55398896bef7ef88f5ab86"
+  },
+  "pairs": 732,
+  "drop": 0.9,
+  "kept_groups": 25,
+  "metrics": {
+    "quietprune": {
+      "identical_masks": 160,
+      "mean_replaced_pct": 6.251366120218579,
+      "median_replaced_pct": 4.0
+    },
+    "saliency": {
+      "identical_masks": 732,
+      "mean_replaced_pct": 0.0,
+      "median_replaced_pct": 0.0
+    }
+  }
+}

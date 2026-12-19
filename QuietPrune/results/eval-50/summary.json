@@ -1,0 +1,278 @@
+{
+  "datasets": {
+    "MMBench": {
+      "rows": 4329,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 72.5085910652921,
+          "prefill_ms": 54.27610329204951,
+          "visual_tokens": 1296.853776853777,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "quietprune": {
+          "score": 72.16494845360825,
+          "prefill_ms": 36.414003252286484,
+          "visual_tokens": 648.4268884268885,
+          "relative_accuracy_pct": 99.5260663507109,
+          "latency_reduction_pct": 32.90969497874677,
+          "pruned_pct": 50.0
+        },
+        "saliency": {
+          "score": 71.30584192439862,
+          "prefill_ms": 35.82687410599124,
+          "visual_tokens": 648.4268884268885,
+          "relative_accuracy_pct": 98.34123222748815,
+          "latency_reduction_pct": 33.99144018646003,
+          "pruned_pct": 50.0
+        },
+        "no_aggregation": {
+          "score": 71.64948453608247,
+          "prefill_ms": 36.91993607869675,
+          "visual_tokens": 648.4268884268885,
+          "relative_accuracy_pct": 98.81516587677726,
+          "latency_reduction_pct": 31.977548424879522,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "MMStar": {
+      "rows": 1500,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 52.06666666666667,
+          "prefill_ms": 53.95379711035639,
+          "visual_tokens": 1299.6266666666668,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "quietprune": {
+          "score": 50.4,
+          "prefill_ms": 36.121961237397045,
+          "visual_tokens": 649.8133333333334,
+          "relative_accuracy_pct": 96.79897567221511,
+          "latency_reduction_pct": 33.05019633092059,
+          "pruned_pct": 50.0
+        },
+        "saliency": {
+          "score": 50.26666666666667,
+          "prefill_ms": 35.61499489471316,
+          "visual_tokens": 649.8133333333334,
+          "relative_accuracy_pct": 96.54289372599231,
+          "latency_reduction_pct": 33.989826847836646,
+          "pruned_pct": 50.0
+        },
+        "no_aggregation": {
+          "score": 50.46666666666667,
+          "prefill_ms": 36.59631812743222,
+          "visual_tokens": 649.8133333333334,
+          "relative_accuracy_pct": 96.9270166453265,
+          "latency_reduction_pct": 32.17100540193939,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "MMMU": {
+      "rows": 900,
+      "tile_cap": 12,
+      "metrics": {
+        "unpruned": {
+          "score": 41.0,
+          "prefill_ms": 111.67115669801004,
+          "visual_tokens": 2378.24,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "quietprune": {
+          "score": 41.44444444444444,
+          "prefill_ms": 55.92206660890952,
+          "visual_tokens": 1189.12,
+          "relative_accuracy_pct": 101.0840108401084,
+          "latency_reduction_pct": 49.92255094111867,
+          "pruned_pct": 50.0
+        },
+        "saliency": {
+          "score": 41.55555555555556,
+          "prefill_ms": 54.814712432368346,
+          "visual_tokens": 1189.12,
+          "relative_accuracy_pct": 101.35501355013551,
+          "latency_reduction_pct": 50.914171525416705,
+          "pruned_pct": 50.0
+        },
+        "no_aggregation": {
+          "score": 40.88888888888889,
+          "prefill_ms": 56.59225482519509,
+          "visual_tokens": 1189.12,
+          "relative_accuracy_pct": 99.72899728997291,
+          "latency_reduction_pct": 49.32240652056973,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "HallusionBench": {
+      "rows": 951,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 35.96138255517187,
+          "aAcc": 55.730809674027334,
+          "fAcc": 26.878612716763005,
+          "qAcc": 25.274725274725274,
+          "prefill_ms": 53.03045372712719,
+          "visual_tokens": 1310.149316508938,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "quietprune": {
+          "score": 34.68961831026709,
+          "aAcc": 54.679284963196636,
+          "fAcc": 25.43352601156069,
+          "qAcc": 23.956043956043956,
+          "prefill_ms": 36.12218802544111,
+          "visual_tokens": 655.074658254469,
+          "relative_accuracy_pct": 96.46352794430625,
+          "latency_reduction_pct": 31.88406757499951,
+          "pruned_pct": 50.0
+        },
+        "saliency": {
+          "score": 36.87402781164748,
+          "aAcc": 56.57202944269191,
+          "fAcc": 27.45664739884393,
+          "qAcc": 26.593406593406595,
+          "prefill_ms": 35.62733792547101,
+          "visual_tokens": 655.074658254469,
+          "relative_accuracy_pct": 102.53784807932628,
+          "latency_reduction_pct": 32.81721082607633,
+          "pruned_pct": 50.0
+        },
+        "no_aggregation": {
+          "score": 34.91189503570751,
+          "aAcc": 55.41535226077813,
+          "fAcc": 25.14450867052023,
+          "qAcc": 24.175824175824175,
+          "prefill_ms": 36.71518719038259,
+          "visual_tokens": 655.074658254469,
+          "relative_accuracy_pct": 97.08162633109491,
+          "latency_reduction_pct": 30.76584375592224,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "AI2D": {
+      "rows": 3088,
+      "tile_cap": 6,
+      "metrics": {
+        "unpruned": {
+          "score": 69.43005181347151,
+          "prefill_ms": 53.05850839708604,
+          "visual_tokens": 1226.5284974093265,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "quietprune": {
+          "score": 67.71373056994818,
+          "prefill_ms": 38.13207200927409,
+          "visual_tokens": 613.2642487046633,
+          "relative_accuracy_pct": 97.52798507462686,
+          "latency_reduction_pct": 28.132031673607514,
+          "pruned_pct": 50.0
+        },
+        "saliency": {
+          "score": 68.4261658031088,
+          "prefill_ms": 37.631102203972965,
+          "visual_tokens": 613.2642487046633,
+          "relative_accuracy_pct": 98.55410447761192,
+          "latency_reduction_pct": 29.07621540668931,
+          "pruned_pct": 50.0
+        },
+        "no_aggregation": {
+          "score": 67.87564766839378,
+          "prefill_ms": 38.58788743537641,
+          "visual_tokens": 613.2642487046633,
+          "relative_accuracy_pct": 97.76119402985074,
+          "latency_reduction_pct": 27.272950934490183,
+          "pruned_pct": 50.0
+        }
+      }
+    },
+    "OCRBench": {
+      "rows": 1000,
+      "tile_cap": 24,
+      "metrics": {
+        "unpruned": {
+          "score": 79.9,
+          "prefill_ms": 147.41973422723822,
+          "visual_tokens": 2998.784,
+          "relative_accuracy_pct": 100.0,
+          "latency_reduction_pct": 0.0,
+          "pruned_pct": 0.0
+        },
+        "quietprune": {
+          "score": 72.39999999999999,
+          "prefill_ms": 69.6087980158627,
+          "visual_tokens": 1499.392,
+          "relative_accuracy_pct": 90.61326658322902,
+          "latency_reduction_pct": 52.78189966849002,
+          "pruned_pct": 50.0
+        },
+        "saliency": {
+          "score": 73.8,
+          "prefill_ms": 69.28418082138523,
+          "visual_tokens": 1499.392,
+          "relative_accuracy_pct": 92.36545682102627,
+          "latency_reduction_pct": 53.00209894925734,
+          "pruned_pct": 50.0
+        },
+        "no_aggregation": {
+          "score": 72.89999999999999,
+          "prefill_ms": 71.416273803683,
+          "visual_tokens": 1499.392,
+          "relative_accuracy_pct": 91.23904881101375,
+          "latency_reduction_pct": 51.55582515594601,
+          "pruned_pct": 50.0
+        }
+      }
+    }
+  },
+  "macro": {
+    "unpruned": {
+      "score": 58.47778201676702,
+      "prefill_ms": 78.90162557531123,
+      "visual_tokens": 1751.6970429064513,
+      "relative_accuracy_pct": 100.0,
+      "latency_reduction_pct": 0.0,
+      "pruned_pct": 0.0
+    },
+    "quietprune": {
+      "score": 56.46879029637799,
+      "prefill_ms": 45.38684819152849,
+      "visual_tokens": 875.8485214532257,
+      "relative_accuracy_pct": 96.56452134280161,
+      "latency_reduction_pct": 42.476662729582216,
+      "pruned_pct": 50.0
+    },
+    "saliency": {
+      "score": 57.03804296022952,
+      "prefill_ms": 44.79986706398366,
+      "visual_tokens": 875.8485214532257,
+      "relative_accuracy_pct": 97.53797253096108,
+      "latency_reduction_pct": 43.22060320389419,
+      "pruned_pct": 50.0
+    },
+    "no_aggregation": {
+      "score": 56.448763799289885,
+      "prefill_ms": 46.13797624346101,
+      "visual_tokens": 875.8485214532257,
+      "relative_accuracy_pct": 96.5302750078733,
+      "latency_reduction_pct": 41.52468227739804,
+      "pruned_pct": 50.0
+    }
+  }
+}

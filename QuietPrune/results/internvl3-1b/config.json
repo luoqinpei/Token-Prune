@@ -1,0 +1,57 @@
+{
+  "name": "internvl3-1b",
+  "samples": 10000,
+  "batch_size": 8,
+  "answer_limit": 64,
+  "lr": 0.0001,
+  "seed": 42,
+  "random_init": false,
+  "device": "cuda",
+  "model": "OpenGVLab/InternVL3-1B-hf",
+  "revision": "014c0583a0d4bedf29fbe2dbff4f865eb998e171",
+  "sources": {
+    "chartqa": [
+      "HuggingFaceM4/ChartQA",
+      "b605b6e08b57faf4359aeb2fe6a3ca595f99b6c5",
+      "data/train-00000-of-00003-49492f364babfa44.parquet"
+    ],
+    "screenqa": [
+      "bevaya/RICO-ScreenQA-Short",
+      "d432b8e9e191447b4d04d99e2740838d7319dac5",
+      "data/train-00000-of-00017.parquet"
+    ],
+    "sharegpt4v": [
+      "lmms-lab/LLaVA-OneVision-Data",
+      "7ca5e5bf8b2006d5dfa0549756198474f0897f63",
+      "sharegpt4v(coco)/train-00000-of-00006.parquet"
+    ],
+    "llava": [
+      "jxu124/llava_instruct_150k",
+      "1d82c97950162ff270ec3f996984854c050d6df3",
+      "data/train-00000-of-00001-24b65c3f2c8b9e1c.parquet"
+    ],
+    "synthdog": [
+      "naver-clova-ix/synthdog-en",
+      "471fb121de4f1806d7f0fd4dde685089c9cb2012",
+      "data/train-00000-of-00084-26dbc51f3d0903b9.parquet"
+    ],
+    "multi_vqa": [
+      "TIGER-Lab/Mantis-Instruct",
+      "01a9edfe0bb8c2582431308c5b2645a9f4796939",
+      "multi_vqa/train-00000-of-00001.parquet"
+    ]
+  },
+  "policy": {
+    "drop": 0.578125,
+    "guided": true,
+    "aggregate": true
+  },
+  "layers": [
+    6,
+    12,
+    18
+  ],
+  "trainable": 4486016,
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "torch": "2.11.0+cu128"
+}
